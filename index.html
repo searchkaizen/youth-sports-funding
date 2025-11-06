@@ -175,7 +175,13 @@
     // This function will be removed when you integrate with Shopify.
     async function fetchData() {
       try {
-        const response = await fetch('.database.json');
+        // ==================================================
+        // === THIS IS THE FIX ===
+        // The path must be './database.json' to specify it is
+        // in the same directory as the index.html file.
+        const response = await fetch('./database.json');
+        // ==================================================
+
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
         }
@@ -183,7 +189,7 @@
         initializeDatabase(databaseJSON);
       } catch (e) {
         console.error("Failed to fetch local database.json:", e);
-        loadingEl.innerHTML = '<p class="text-red-600">Error: Could not load database.json. Please check the file path and console.</p>';
+        loadingEl.innerHTML = '<p class="text-red-600 font-medium">Error: Could not load database.json. Please check the file path and console.</p>';
       }
     }
     // =================================================
