@@ -1,0 +1,361 @@
+<!--
+  This is a Shopify-friendly HTML, CSS, and JS scaffolding.
+  You can paste this code into a new Page Template, a new Section,
+  or a "Custom Liquid" / "Custom HTML" block on an existing page.
+
+  This file LOADS TAILWIND CSS from a CDN for styling.
+  If your Shopify theme already uses Tailwind, you can remove this script.
+-->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Font (Inter) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* Basic style resets and font application */
+  .funding-database-container {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* Style for the active filter button */
+  .filter-btn.active {
+    background-color: #4f46e5; /* indigo-600 */
+    color: white;
+  }
+  
+  /* Style for the active view toggle */
+  .view-toggle-btn.active {
+     background-color: #e0e7ff; /* indigo-100 */
+     color: #3730a3; /* indigo-800 */
+  }
+</style>
+
+<div class="funding-database-container bg-gray-50 p-4 sm:p-6 lg:p-8 rounded-lg">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- 1. Header -->
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Youth Sports Funding Database</h1>
+      <p class="mt-3 text-lg text-gray-600">
+        A curated list of verified grants, sponsorships, and financial aid opportunities for teams, clubs, non-profits, and families.
+      </p>
+    </div>
+
+    <!-- 2. Filters & Toggles -->
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+      
+      <!-- Category Filters -->
+      <div id="category-filters" class="flex flex-wrap gap-2">
+        <button class="filter-btn active font-medium py-2 px-4 rounded-full text-sm bg-white border border-gray-300 text-gray-700 hover:bg-gray-100 transition" data-category="national_programs">
+          National
+        </button>
+        <button class="filter-btn font-medium py-2 px-4 rounded-full text-sm bg-white border border-gray-300 text-gray-700 hover:bg-gray-100 transition" data-category="multi_regional_programs">
+          Multi-Regional
+        </button>
+        <button class="filter-btn font-medium py-2 px-4 rounded-full text-sm bg-white border border-gray-300 text-gray-700 hover:bg-gray-100 transition" data-category="regional_programs">
+          Regional (By State)
+        </button>
+        <button class="filter-btn font-medium py-2 px-4 rounded-full text-sm bg-white border border-gray-300 text-gray-700 hover:bg-gray-100 transition" data-category="related_funding">
+          Related Funding
+        </button>
+      </div>
+      
+      <!-- View Toggles -->
+      <div id="view-toggles" class="flex-shrink-0 bg-gray-200 p-0.5 rounded-lg flex">
+        <button class="view-toggle-btn active w-full sm:w-auto py-1.5 px-3 rounded-md text-sm font-medium text-gray-700" data-view="grid" title="Grid View">
+          <!-- Grid Icon SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+          <span class="sr-only sm:not-sr-only">Grid</span>
+        </button>
+        <button class="view-toggle-btn w-full sm:w-auto py-1.5 px-3 rounded-md text-sm font-medium text-gray-700" data-view="list" title="List View">
+          <!-- List Icon SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd" />
+          </svg>
+           <span class="sr-only sm:not-sr-only">List</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 3. Dynamic Content Area -->
+    <div id="loading-indicator" class="text-center p-12">
+      <p class="text-gray-600">Loading opportunities...</p>
+    </div>
+    
+    <div id="database-content" class="hidden">
+      <!-- JavaScript will inject Grid or List view here -->
+    </div>
+    
+    <div id="no-results" class="hidden text-center p-12 bg-white rounded-lg shadow-sm">
+       <h3 class="text-xl font-medium text-gray-900">No programs found</h3>
+       <p class="text-gray-500 mt-2">No programs match the current filter. Try a different category.</p>
+    </div>
+
+    <!-- 4. Static Sponsorship Playbook Section -->
+    <div class="mt-12 pt-8 border-t border-gray-200">
+        <h2 class="text-2xl font-bold text-gray-900">The Hyper-Local Sponsorship Playbook</h2>
+        <p class="mt-2 text-lg text-gray-600">Can't find a national grant? Get funding from local businesses. Here’s how.</p>
+        
+        <div class="mt-6 bg-white p-6 sm:p-8 rounded-lg shadow-sm">
+            <h3 class="text-xl font-semibold text-gray-900">Step 1: Identify Your Target Market</h3>
+            <p class="mt-2 text-gray-600">Target businesses that serve parents and families in your area. They already want your customers.</p>
+            <ul class="mt-4 list-disc list-inside space-y-2 text-gray-600">
+              <li><strong>Franchises:</strong> Chick-fil-A, Jersey Mike’s, Smoothie King</li>
+              <li><strong>Family Services:</strong> Pediatric Dentists, Orthodontists, Real Estate Agents, Insurance Agents</li>
+              <li><strong>Local Auto:</strong> Dealerships (like local Chevy dealers), Auto Repair Shops</li>
+            </ul>
+
+            <h3 class="mt-6 text-xl font-semibold text-gray-900">Step 2: Create a Tiered Proposal</h3>
+            <p class="mt-2 text-gray-600">Never ask for "a donation." Offer a partnership. Present 3 clear options:</p>
+            <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="border rounded-lg p-4">
+                    <p class="font-semibold text-indigo-600">Bronze Tier (~$250)</p>
+                    <p class="text-sm text-gray-600">Logo on team website & one social media shout-out.</p>
+                </div>
+                <div class="border rounded-lg p-4">
+                    <p class="font-semibold text-indigo-600">Silver Tier (~$500)</p>
+                    <p class="text-sm text-gray-600">Bronze benefits + Logo on shared team banner at all games.</p>
+                </div>
+                <div class="border rounded-lg p-4">
+                    <p class="font-semibold text-indigo-600">Gold Tier (~$1,000+)</p>
+                    <p class="text-sm text-gray-600">Silver benefits + Logo on team jerseys/practice gear.</p>
+                </div>
+            </div>
+
+            <h3 class="mt-6 text-xl font-semibold text-gray-900">Step 3: The Call to Action</h3>
+            <p class="mt-2 text-gray-600">Attach your 1-page proposal to a personal email. Make it easy to say yes.</p>
+             <ul class="mt-4 list-disc list-inside space-y-2 text-gray-600">
+              <li><strong>Be flexible:</strong> Ask for cash, product donation (e.g., 50 pizzas for the team party), or a discount for your members.</li>
+              <li><strong>Be professional:</strong> Attach a simple PDF with your team's mission, demographics (e.g., "80 families, ages 8-10"), and your tiers.</li>
+            </ul>
+        </div>
+    </div>
+
+  </div>
+</div>
+
+<!--
+  JAVASCRIPT LOGIC
+  This script fetches the JSON and handles the filtering and view toggling.
+-->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+
+    // --- State Management ---
+    let allPrograms = {};
+    let currentCategory = 'national_programs'; // Default category
+    let currentView = 'grid'; // Default view
+    
+    // --- Selectors ---
+    const contentEl = document.getElementById('database-content');
+    const loadingEl = document.getElementById('loading-indicator');
+    const noResultsEl = document.getElementById('no-results');
+    const categoryFiltersEl = document.getElementById('category-filters');
+    const viewTogglesEl = document.getElementById('view-toggles');
+
+    // =================================================================
+    // === SHOPIFY INTEGRATION POINT ===
+    // =================================================================
+    // In Shopify, you will NOT use fetch(). You will load the JSON
+    // from your page metafield.
+    //
+    // 1. REMOVE the `fetchData()` function call below.
+    // 2. UNCOMMENT the following 2 lines and paste your Liquid:
+    //
+    // const databaseJSON = {{ page.metafields.custom.grant_database.value | json }};
+    // initializeDatabase(databaseJSON);
+    //
+    // =================================================================
+    
+    // === FOR LOCAL TESTING (Using database.json) ===
+    // This function will be removed when you integrate with Shopify.
+    async function fetchData() {
+      try {
+        const response = await fetch('.database.json');
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        const databaseJSON = await response.json();
+        initializeDatabase(databaseJSON);
+      } catch (e) {
+        console.error("Failed to fetch local database.json:", e);
+        loadingEl.innerHTML = '<p class="text-red-600">Error: Could not load database.json. Please check the file path and console.</p>';
+      }
+    }
+    // =================================================
+    
+    
+    /**
+     * Main function to set up the database and render the initial view.
+     * This is called by `fetchData()` or directly by the Shopify Liquid variable.
+     */
+    function initializeDatabase(databaseJSON) {
+      allPrograms = databaseJSON;
+      
+      // Hide loading, show content
+      loadingEl.style.display = 'none';
+      contentEl.style.display = 'block';
+
+      setupEventListeners();
+      renderPrograms();
+    }
+
+    /**
+     * Sets up all click listeners for filters and toggles.
+     */
+    function setupEventListeners() {
+      // Category filter clicks
+      categoryFiltersEl.addEventListener('click', (e) => {
+        const button = e.target.closest('button.filter-btn');
+        if (button) {
+          currentCategory = button.dataset.category;
+          
+          // Update active class
+          categoryFiltersEl.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+          
+          renderPrograms();
+        }
+      });
+      
+      // View toggle clicks
+      viewTogglesEl.addEventListener('click', (e) => {
+        const button = e.target.closest('button.view-toggle-btn');
+        if (button) {
+          currentView = button.dataset.view;
+          
+          // Update active class
+          viewTogglesEl.querySelectorAll('.view-toggle-btn').forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+          
+          renderPrograms();
+        }
+      });
+    }
+
+    /**
+     * The main render function.
+     * Filters the data based on state and renders the correct view.
+     */
+    function renderPrograms() {
+      // Clear previous content
+      contentEl.innerHTML = '';
+      
+      const programs = allPrograms[currentCategory] || [];
+
+      if (programs.length === 0) {
+        noResultsEl.style.display = 'block';
+        contentEl.style.display = 'none';
+        return;
+      }
+      
+      noResultsEl.style.display = 'none';
+      contentEl.style.display = 'block';
+
+      if (currentView === 'grid') {
+        renderGridView(programs);
+      } else {
+        renderListView(programs);
+      }
+    }
+
+    /**
+     * Renders the data as a responsive grid of cards.
+     */
+    function renderGridView(programs) {
+      const gridHtml = `
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          ${programs.map(program => `
+            <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+              <div class="p-6 flex-grow">
+                <h3 class="text-lg font-semibold text-gray-900">${program.program_name}</h3>
+                <p class="mt-2 text-sm text-gray-600">${program.description}</p>
+                
+                <div class="mt-4 space-y-2">
+                  <p class="text-sm text-gray-500">
+                    <span class="font-medium text-gray-700">Eligibility:</span> ${program.eligible_applicants}
+                  </p>
+                  <p class="text-sm text-gray-500">
+                    <span class="font-medium text-gray-700">Amount:</span> ${program.funding_amount}
+                  </p>
+                  <p class="text-sm text-gray-500">
+                    <span class="font-medium text-gray-700">Deadline:</span> ${program.deadline}
+                  </p>
+                  <p class="text-sm text-gray-500">
+                    <span class="font-medium text-gray-700">Scope:</span> ${program.geographic_scope}
+                  </p>
+                </div>
+              </div>
+              
+              <div class="bg-gray-50 px-6 py-4">
+                <a href="${program.link}" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-indigo-600 hover:text-indigo-500">
+                  Apply Now &rarr;
+                </a>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      contentEl.innerHTML = gridHtml;
+    }
+
+    /**
+     * Renders the data as a responsive table.
+     */
+    function renderListView(programs) {
+      const listHtml = `
+        <div class="bg-white shadow-md rounded-lg overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Program</th>
+                  <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Eligibility</th>
+                  <!-- Hide on mobile -->
+                  <th scope="col" class="hidden md:table-cell px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Amount</th>
+                  <!-- Hide on mobile -->
+                  <th scope="col" class="hidden sm:table-cell px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Deadline</th>
+                  <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Link</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                ${programs.map(program => `
+                  <tr>
+                    <td class="px-6 py-4 whitespace-nowrap">
+                      <div class="text-sm font-medium text-gray-900">${program.program_name}</div>
+                      <div class="text-sm text-gray-500 md:hidden">${program.funding_amount}</div> <!-- Show amount on mobile here -->
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap">
+                      <div class="text-sm text-gray-600">${program.eligible_applicants}</div>
+                    </td>
+                    <!-- Hide on mobile -->
+                    <td class="hidden md:table-cell px-6 py-4 whitespace-nowrap">
+                      <span class="text-sm text-gray-600">${program.funding_amount}</span>
+                    </td>
+                    <!-- Hide on mobile -->
+                    <td class="hidden sm:table-cell px-6 py-4 whitespace-nowrap">
+                      <span class="text-sm text-gray-600">${program.deadline}</span>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                      <a href="${program.link}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:text-indigo-900">Apply</a>
+                    </td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      contentEl.innerHTML = listHtml;
+    }
+    
+    // --- Initial Call ---
+    fetchData(); // For local testing
+    // Remember to comment out fetchData() and use the Shopify integration code above when you go live.
+
+  });
+</script>

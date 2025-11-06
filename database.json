@@ -1,0 +1,527 @@
+{
+  "national_programs": [
+    {
+      "id": "dicks_store",
+      "program_name": "Dick’s Sporting Goods (Store)",
+      "program_type": "Sponsorship / Donation",
+      "funding_amount": "Varies (In-kind or cash)",
+      "eligible_applicants": "Youth teams, leagues, schools, nonprofits",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://www.dickssportinggoods.com/s/marketing/sponsorships-and-donations",
+      "description": "Store-level sponsorships and donations for local community teams and leagues. Apply online."
+    },
+    {
+      "id": "dicks_foundation",
+      "program_name": "DICK’S Sporting Goods Foundation",
+      "program_type": "Grant / Sponsorship",
+      "funding_amount": "$1,000 - $100,000",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://dsyf.org/grantmaking/how-to-apply/application-procedures/",
+      "description": "Major 'Sports Matter' grants for 501(c)(3)s and schools to increase access to youth sports."
+    },
+    {
+      "id": "nfl_grassroots",
+      "program_name": "NFL Foundation Grassroots",
+      "program_type": "Grant (Field Improvement)",
+      "funding_amount": "Up to $250,000",
+      "eligible_applicants": "501(c)(3) nonprofits, local government (for football)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Annual Cycle",
+      "link": "https://www.nflfoundation.org/applications/grant_programs/view/19",
+      "description": "Specifically provides funding for building, renovating, or improving community football fields. Managed via LISC."
+    },
+    {
+      "id": "jersey_mikes",
+      "program_name": "Jersey Mike’s",
+      "program_type": "Fundraising Partnership",
+      "funding_amount": "Varies (Day of Giving)",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://jerseymikes.force4good.com/apply",
+      "description": "Open application for 501(c)(3)s and schools to partner with local stores for fundraising, including 'Day of Giving'."
+    },
+    {
+      "id": "smoothie_king_ffg",
+      "program_name": "Smoothie King (Force for Good)",
+      "program_type": "Sponsorship / Fundraising",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, youth organizations",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://smoothieking.force4good.com/apply",
+      "description": "National portal for nonprofits and schools to request sponsorships or fundraising support from local stores."
+    },
+    {
+      "id": "finish_line",
+      "program_name": "Finish Line Youth Foundation",
+      "program_type": "Grant",
+      "funding_amount": "$5,000 - $75,000",
+      "eligible_applicants": "501(c)(3) nonprofits (youth, active lifestyle)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Quarterly Cycles",
+      "link": "https://www.finishline.com/foundation-grants",
+      "description": "Public grant cycles for 501(c)(3)s supporting youth athletic participation and healthy lifestyles."
+    },
+    {
+      "id": "mlb_ydf",
+      "program_name": "MLB-MLBPA Youth Dev. Foundation",
+      "program_type": "Grant / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools (for baseball/softball)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://www.mlb.com/youth-development-foundation",
+      "description": "Open grant application for 501(c)(3)s and schools that promote baseball and softball participation."
+    },
+    {
+      "id": "good_sports",
+      "program_name": "Good Sports (Equipment Grant)",
+      "program_type": "Equipment Grant",
+      "funding_amount": "Varies (In-kind equipment)",
+      "eligible_applicants": "Schools, nonprofits (Disaster Relief focus)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://www.goodsports.org/disasterrecovery/grant-info/",
+      "description": "Provides sports equipment to organizations, schools, and programs impacted by natural disasters."
+    },
+    {
+      "id": "all_kids_play",
+      "program_name": "All Kids Play",
+      "program_type": "Grant / Financial Assistance",
+      "funding_amount": "Varies (Need-based)",
+      "eligible_applicants": "Families, youth athletes, organizations (need-based)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://allkidsplay.org/youth-sports-grants/",
+      "description": "Open grant program to help cover registration fees, equipment, and costs for income-restricted families."
+    },
+    {
+      "id": "every_kid_sports",
+      "program_name": "Every Kid Sports",
+      "program_type": "Grant / Financial Assistance",
+      "funding_amount": "Up to $150 per child",
+      "eligible_applicants": "Families (income-based, for registration fees)",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Seasonal Cycles",
+      "link": "https://everykidsports.org/",
+      "description": "Open national grant to cover registration fees for income-restricted families (ages 4-18)."
+    },
+    {
+      "id": "ncys",
+      "program_name": "NCYS (Funding Resource Portal)",
+      "program_type": "Funding Resource Portal",
+      "funding_amount": "Varies",
+      "eligible_applicants": "Youth sports organizations, nonprofits",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Varies by Grant",
+      "link": "https://ncys.org/grant-opportunities/grant-opportunity/",
+      "description": "A centralized hub listing open grant opportunities for youth sports organizations."
+    },
+    {
+      "id": "nrpa",
+      "program_name": "NRPA (Funding Resource Hub)",
+      "program_type": "Funding Resource Hub",
+      "funding_amount": "Varies",
+      "eligible_applicants": "Parks and rec agencies, nonprofits",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Varies by Grant",
+      "link": "https://www.nrpa.org/our-work/Grant-Fundraising-Resources/",
+      "description": "A regularly updated list of grants for parks, recreation, and community health initiatives."
+    },
+    {
+      "id": "wsf",
+      "program_name": "Women’s Sports Foundation (WSF)",
+      "program_type": "Grant / Scholarship",
+      "funding_amount": "Varies by program",
+      "eligible_applicants": "Female athletes, schools, community organizations",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Cyclical",
+      "link": "https://www.womenssportsfoundation.org/what-we-do/wsf-programs/",
+      "description": "Manages several grant programs (e.g., Travel & Training Fund) to support girls' and women's sports."
+    },
+    {
+      "id": "i9_sports",
+      "program_name": "i9 Sports Association Grant",
+      "program_type": "Grant / Financial Assistance",
+      "funding_amount": "Varies (Covers registration)",
+      "eligible_applicants": "Families, youth athletes",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Rolling",
+      "link": "https://www.i9sa.org/apply-for-grant/",
+      "description": "Open application for families in financial need to cover i9 Sports registration fees."
+    }
+  ],
+  "multi_regional_programs": [
+    {
+      "id": "walmart_spark",
+      "program_name": "Walmart Spark Good Local Grants",
+      "program_type": "Grant",
+      "funding_amount": "$250 - $5,000",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "National (U.S., locally managed)",
+      "deadline": "Quarterly",
+      "link": "https://www.walmart.org/how-we-give/program-guidelines/spark-good-local-grants-guidelines",
+      "description": "National program where 501(c)(3)s can apply for local grants, including for youth sports, managed by local stores."
+    },
+    {
+      "id": "target_giving",
+      "program_name": "Target Corporate Giving",
+      "program_type": "Grant / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "National (U.S., locally managed)",
+      "deadline": "Varies (Local)",
+      "link": "https://corporate.target.com/sustainability-governance/communities/grants-corporate-giving",
+      "description": "Community grants managed regionally. Not sports-focused, but local stores may fund sports as part of community wellness."
+    },
+    {
+      "id": "boa",
+      "program_name": "Bank of America",
+      "program_type": "Grant / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits",
+      "geographic_scope": "Multi-Regional (Managed by local markets)",
+      "deadline": "Rolling (Local)",
+      "link": "https://about.bankofamerica.com/en/making-an-impact/grant-funding-for-nonprofits-sponsorship-programs",
+      "description": "Open application for 501(c)(3)s, managed by local BofA markets. Sports funding depends on local alignment."
+    },
+    {
+      "id": "kroger",
+      "program_name": "Kroger",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies (Local)",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Multi-Regional (Market Areas across U.S.)",
+      "deadline": "Rolling (Local)",
+      "link": "https://www.thekrogerco.com/community/",
+      "description": "Community giving programs, including donations, managed by regional divisions in Kroger operating areas."
+    },
+    {
+      "id": "nike_cif",
+      "program_name": "Nike Community Impact Fund",
+      "program_type": "Grant",
+      "funding_amount": "$5,000 - $25,000",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Multi-Regional (Specific key U.S. cities)",
+      "deadline": "Annual Cycle",
+      "link": "https://about.nike.com/en/mission/initiatives/nike-community-impact-fund",
+      "description": "Offers grants to 501(c)(3)s and schools supporting youth sports in specific U.S. cities where Nike employees live."
+    },
+    {
+      "id": "chevy_youth",
+      "program_name": "Chevrolet Youth Sports",
+      "program_type": "Sponsorship / Donation",
+      "funding_amount": "Varies (In-kind)",
+      "eligible_applicants": "Youth sports leagues (baseball, softball, hockey)",
+      "geographic_scope": "National (Via local dealerships, limited sports)",
+      "deadline": "Varies (Local Dealer)",
+      "link": "https://www.chevrolet.com/youth-sports",
+      "description": "Supports local leagues (baseball, softball, hockey) through participating local Chevy dealerships."
+    },
+    {
+      "id": "tmobile_ll",
+      "program_name": "T-Mobile Little League",
+      "program_type": "Sponsorship / Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "Official Little League chartered leagues",
+      "geographic_scope": "National (Restricted to Little League)",
+      "deadline": "Annual Cycle",
+      "link": "https://tmobilelittleleaguesponsorship.com/",
+      "description": "National program, but strictly limited to officially chartered Little League programs."
+    },
+    {
+      "id": "us_soccer",
+      "program_name": "U.S. Soccer (Innovate to Grow)",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "U.S. Soccer Member organizations",
+      "geographic_scope": "National (Restricted to U.S. Soccer Members)",
+      "deadline": "Annual Cycle",
+      "link": "https://www.ussoccer.com/soccer-forward/innovate-to-grow",
+      "description": "Provides grants to increase participation, but is restricted to official U.S. Soccer member organizations (e.g., state associations)."
+    },
+    {
+      "id": "chickfila",
+      "program_name": "Chick-fil-A",
+      "program_type": "Donation / Fundraising",
+      "funding_amount": "Varies (Local)",
+      "eligible_applicants": "Schools, 501(c)(3) nonprofits, community teams",
+      "geographic_scope": "National (Local restaurant/franchise level)",
+      "deadline": "Rolling (Local)",
+      "link": "https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/how-do-i-request-a-donation-from-chick-fil-a",
+      "description": "Local donations and 'Spirit Night' fundraisers managed by individual franchise operators. Apply locally."
+    },
+    {
+      "id": "publix",
+      "program_name": "Publix (Giving & Sponsorship)",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, community organizations",
+      "geographic_scope": "Regional (Southeastern U.S.)",
+      "deadline": "Rolling",
+      "link": "https://corporate.publix.com/about-publix/publix-faq/request-support-sponsorship/publix-community-giving",
+      "description": "Public request form for 501(c)(3)s and events, but limited to Publix's operating states in the Southeastern U.S."
+    },
+    {
+      "id": "meijer",
+      "program_name": "Meijer",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Midwest U.S.)",
+      "deadline": "Rolling",
+      "link": "https://meijercommunity.com/youth",
+      "description": "Community giving request form for 501(c)(3) organizations within Meijer's regional footprint in the Midwest."
+    },
+    {
+      "id": "heb",
+      "program_name": "H-E-B",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Texas & Mexico)",
+      "deadline": "Rolling",
+      "link": "https://newsroom.heb.com/application-faq/",
+      "description": "Open application for 501(c)(3)s and schools, but geographically limited to H-E-B's operating areas in Texas."
+    },
+    {
+      "id": "hyvee",
+      "program_name": "Hy-Vee",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, youth organizations",
+      "geographic_scope": "Regional (Midwest U.S.)",
+      "deadline": "Rolling",
+      "link": "https://submit.hy-vee.com/submit",
+      "description": "Public submission portal for donations and sponsorships, but restricted to Hy-Vee’s regional markets in the Midwest."
+    },
+    {
+      "id": "smoothie_king_local",
+      "program_name": "Smoothie King (Local Sponsorships)",
+      "program_type": "Sponsorship / Donation",
+      "funding_amount": "Varies",
+      "eligible_applicants": "Schools, youth teams, 501(c)(3)s, events",
+      "geographic_scope": "Regional (U.S. — franchise locations)",
+      "deadline": "Rolling",
+      "link": "https://www.smoothieking.com/landing-pages/sponsorships",
+      "description": "General sponsorship request form handled at the regional or local franchise level."
+    }
+  ],
+  "regional_programs": [
+    {
+      "id": "la_blue",
+      "program_name": "LA Blue Foundation",
+      "program_type": "Sponsorship / Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, community organizations",
+      "geographic_scope": "Regional (Louisiana)",
+      "deadline": "Rolling",
+      "link": "https://labluefoundation.org/corporate-sponsorships/eligibility-requirements/",
+      "description": "Sponsorships for community-based orgs, including youth sports, focused on health and wellness in Louisiana."
+    },
+    {
+      "id": "peoples_health",
+      "program_name": "Peoples Health",
+      "program_type": "Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Louisiana)",
+      "deadline": "Rolling",
+      "link": "https://www.stage-azure-peopleshealth.uhc.com/about-us/sponsorships.html",
+      "description": "Public sponsorship request form for community events and nonprofits, limited to Louisiana."
+    },
+    {
+      "id": "multnomah_athletic",
+      "program_name": "Multnomah Athletic Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Oregon & SW Washington)",
+      "deadline": "Annual Cycles",
+      "link": "https://www.multnomahathleticfoundation.com/grants/grant-details/",
+      "description": "Open grant applications for nonprofits and schools that expand access to athletics for youth in OR and SW WA."
+    },
+    {
+      "id": "olympic_club",
+      "program_name": "Olympic Club Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (San Francisco Bay Area, CA)",
+      "deadline": "Annual Cycles",
+      "link": "https://www.olympicclubfoundation.org/how-our-grants-work",
+      "description": "Open grants for youth sports organizations serving underserved youth in the San Francisco Bay Area."
+    },
+    {
+      "id": "astac",
+      "program_name": "ASTAC",
+      "program_type": "Donation / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "Schools, 501(c)(3) nonprofits, community organizations",
+      "geographic_scope": "Regional (North Slope Borough, AK)",
+      "deadline": "Rolling",
+      "link": "https://www.astac.net/donations/",
+      "description": "Donation request form for community organizations and youth programs within ASTAC’s service area in Alaska."
+    },
+    {
+      "id": "rangers_foundation",
+      "program_name": "Texas Rangers Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (North Texas)",
+      "deadline": "Annual Cycle",
+      "link": "https://www.mlb.com/rangers/community/foundation/grant-program",
+      "description": "Open annual grant program for 501(c)(3)s supporting youth health, education, and athletics in North Texas."
+    },
+    {
+      "id": "cardinals_care",
+      "program_name": "St. Louis Cardinals Care",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, youth organizations, schools",
+      "geographic_scope": "Regional (Missouri area)",
+      "deadline": "Biannual Cycles",
+      "link": "https://www.mlb.com/cardinals/community/grants",
+      "description": "Open grant applications for nonprofits that provide services to children, including youth sports, in the St. Louis area."
+    },
+    {
+      "id": "dbacks_foundation",
+      "program_name": "Arizona Diamondbacks Foundation",
+      "program_type": "Grant / Sponsorship",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, youth baseball/softball leagues",
+      "geographic_scope": "Regional (Arizona)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.mlb.com/dbacks/community/foundation/grand-slam-awards",
+      "description": "Offers 'Grand Slam Awards' and a 'Play Ball Fund' for Arizona nonprofits and youth baseball/softball leagues."
+    },
+    {
+      "id": "sf_49ers",
+      "program_name": "San Francisco 49ers Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (San Francisco Bay Area, CA)",
+      "deadline": "Annual Cycles",
+      "link": "https://sfcharities.versaic.com/login",
+      "description": "Charitable grant application site for 501(c)(3)s supporting youth and education in the Bay Area."
+    },
+    {
+      "id": "tournament_roses",
+      "program_name": "Tournament of Roses Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Pasadena, CA area)",
+      "deadline": "Annual Cycle",
+      "link": "https://tournamentofroses.com/foundation/",
+      "description": "Open annual grants for 501(c)(3)s providing sports, recreation, and community programs in the Pasadena area."
+    },
+    {
+      "id": "care_for_kids",
+      "program_name": "Care for Kids",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, youth programs",
+      "geographic_scope": "Regional (Connecticut area)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.careforkids.org/funding/",
+      "description": "Open grants for 501(c)(3)s supporting children’s health, education, and recreation (including sports) in Connecticut."
+    },
+    {
+      "id": "redding_rancheria",
+      "program_name": "Redding Rancheria Community Fund",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, public agencies",
+      "geographic_scope": "Regional (Northern California)",
+      "deadline": "Annual Cycles",
+      "link": "https://cfnorthstate.org/grants/redding-rancheria-community-fund/",
+      "description": "Open grants for nonprofits supporting youth and community programs in Shasta and neighboring NorCal counties."
+    },
+    {
+      "id": "level_up_sd",
+      "program_name": "Level Up SD",
+      "program_type": "Grant / Program Partnership",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools serving SDUSD",
+      "geographic_scope": "Regional (San Diego, CA)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.sdfoundation.org/community-impact/impact-areas/education/level-up-sd/",
+      "description": "Funds summer enrichment programs for San Diego Unified School District students, in partnership with local nonprofits."
+    },
+    {
+      "id": "wild_rivers_cf",
+      "program_name": "Wild Rivers Community Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools, public agencies",
+      "geographic_scope": "Regional (Northern CA & Southern OR)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.wildriverscf.org/requesting-support/grantseekers-portal/",
+      "description": "Open grants for nonprofits and public agencies supporting youth and community in Northern CA and Southern OR."
+    },
+    {
+      "id": "zable_foundation",
+      "program_name": "Zable Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (San Diego County, CA)",
+      "deadline": "Rolling",
+      "link": "https://www.zablefoundation.org/grant-process/",
+      "description": "Open grant process for 501(c)(3)s supporting youth, education, and sports, primarily in San Diego County."
+    },
+    {
+      "id": "lakers_youth",
+      "program_name": "Lakers Youth Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Southern California)",
+      "deadline": "Quarterly Cycles",
+      "link": "https://www.nba.com/lakers/community/lakers-youth-foundation-quarterly-grants",
+      "description": "Open quarterly grants for 501(c)(3)s supporting youth education, health, and sports in Southern California."
+    },
+    {
+      "id": "angels_baseball",
+      "program_name": "Angels Baseball Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Southern California)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.mlb.com/angels/community/baseball-foundation/grants",
+      "description": "Open grants for 501(c)(3)s providing youth programs (education, health, arts, athletics) in Southern California."
+    },
+    {
+      "id": "dodgers_foundation",
+      "program_name": "Los Angeles Dodgers Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits, schools",
+      "geographic_scope": "Regional (Los Angeles County, CA)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://www.mlb.com/dodgers/community/foundation/apply-for-funding",
+      "description": "Open applications for nonprofits serving youth and families in Los Angeles County via sports and education."
+    }
+  ],
+  "related_funding": [
+    {
+      "id": "nba_foundation",
+      "program_name": "NBA Foundation",
+      "program_type": "Grant",
+      "funding_amount": "Varies",
+      "eligible_applicants": "501(c)(3) nonprofits supporting Black youth",
+      "geographic_scope": "National (U.S.)",
+      "deadline": "Varies (Cycles)",
+      "link": "https://nbafoundation.nba.com/",
+      "description": "Provides grants to organizations focused on workforce and career advancement for Black youth, not for sports participation."
+    }
+  ]
+}
